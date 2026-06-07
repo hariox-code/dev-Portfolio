@@ -3,11 +3,18 @@ import mongoose from "mongoose"
 import cors from "cors"
 import User from "./formModel.js"
 import bcrypt from 'bcrypt'
+import dotenv from "dotenv";
+
+dotenv.config();
+
+
 const app = express()
 app.use(express.json())
 app.use(cors())
 
-mongoose.connect("mongodb://localhost:27017/Portfolio")
+
+
+mongoose.connect(process.env.MONGO_URI)
 .then(() => console.log("DB connected"))
 .catch((e) => console.log(e.message))
 
