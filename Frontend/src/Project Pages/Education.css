@@ -1,0 +1,46 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color:#101010;
+    --secondary-color:#00ff99;
+    --text-color:#ffffff;
+    --color:#d6dbd6;
+    --body-text:#00c189;
+}
+.edu-head{
+    color: var(--text-color);
+    font-size: 45px;
+    font-family: sans-serif;
+    font-weight: bolder;
+}
+.education-box{
+    height: 200px;
+    width: 350px;
+    background-color: #1c1b1b;
+    margin-bottom: 10px;
+    margin-right: 15px;
+    border-radius: 10px;
+    padding: 20px;
+}
+.content{
+    color: #00c189;
+}
+.content-head{
+    color: white;
+    font-family: sans-serif;
+    font-weight: bolder;
+    font-family: 45px;
+    margin-bottom: 20px;
+}
+.content-sub-head{
+    color: white;
+    font-family: sans-serif;
+}
+@media (max-width: 480px) { 
+    .tech-description{
+        color: var(--color);
+    }
+}

@@ -1,0 +1,31 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color:#101010;
+    --secondary-color:#00ff99;
+    --text-color:#ffffff;
+    --color:#d6dbd6;
+    --body-text:#00c189;
+}
+.experience-box{
+    height: 200px;
+    width: 350px;
+    color: var(--text-color);
+    background-color:#1c1b1b;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+.experience-header{
+    color: var(--text-color);
+    font-family: sans-serif;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-size: 43px;
+}
+.experience-date{
+    color: var(--secondary-color);
+}

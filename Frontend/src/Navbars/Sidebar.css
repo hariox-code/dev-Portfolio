@@ -1,0 +1,77 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color:#101010;
+    --secondary-color:#00ff99;
+    --text-color:#ffffff;
+    --color:#d6dbd6;
+    --body-text:#00c189;
+}
+.sidenavbrand{
+    color: var(--secondary-color);
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 50px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.spanText{
+  color: var(--text-color);
+}
+.nav-container{
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0px;
+    z-index: 1;
+}
+.navsidebar{
+    height: 100vh;
+  margin-top: 20px;
+  text-align: start;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+}
+.navsidebar li{
+  padding-top: 20px;
+  list-style: none;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+.navsideitem{
+     color: var(--text-color);
+    text-decoration: none;
+}
+.navsideitem:hover{
+    color: var(--secondary-color);
+}
+@media(max-width:768px){
+        .nav-container{
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--primary-color);
+    position: fixed;
+    top: 0;
+    left: 0px;
+    float: left;
+    overflow: hidden;
+   
+    }
+}
+@media(max-width:578px){
+    .nav-container{
+    height: 100vh;
+    background-color: var(--primary-color);
+    position: fixed;
+    top: 0;
+    left: 0px;
+    }
+
+}

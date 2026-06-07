@@ -1,0 +1,104 @@
+:root{
+    --primary-color:#101010;
+    --secondary-color:#00ff99;
+    --text-color:#fffff;
+    --color:#d6dbd6;
+    --body-text:#00c189;
+}
+:root{
+    --primary-color:#101010;
+    --secondary-color:#00ff99;
+    --text-color:#ffffff;
+    --color:#d6dbd6;
+    --body-text:#00c189;
+}
+.skill-head{
+       color: var(--text-color);
+    font-size: 40px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+.skill-span{
+    color: var(--secondary-color);
+}
+.skillBtn{
+    color: var(--color);
+    background-color: #292828;
+    padding: 10px;
+    font-size: 16px;
+    padding-left: 35px;
+    padding-right: 35px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+   border: none;
+   font-family: sans-serif;
+   font-weight: bold;
+
+}
+.skillBtnHover{
+    color: var(--primary-color);
+    background-color:var(--secondary-color);
+    padding: 10px;
+    font-size: 16px;
+    padding-left: 35px;
+    padding-right: 35px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+   border: none;
+      font-family: sans-serif;
+   font-weight: bold;
+}
+.edBtn{
+    color: var(--color);
+    background-color: #292828;
+    padding: 10px;
+    font-size: 16px;
+    padding-left: 35px;
+    padding-right: 35px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+   border: none;
+   font-family: sans-serif;
+   font-weight: bold;
+}
+.edBtnActive{
+    color: var(--primary-color);
+    background-color:var(--secondary-color);
+    padding: 10px;
+    font-size: 16px;
+    padding-left: 35px;
+    padding-right: 35px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+   border: none;
+      font-family: sans-serif;
+   font-weight: bold;
+}
+.expBtn{
+    color: var(--color);
+    background-color: #292828;
+    padding: 10px;
+    font-size: 16px;
+    padding-left: 35px;
+    padding-right: 35px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+   border: none;
+   font-family: sans-serif;
+   font-weight: bold;
+}
+.expBtnActive{
+    color: var(--primary-color);
+    background-color:var(--secondary-color);
+    padding: 10px;
+    font-size: 16px;
+    padding-left: 35px;
+    padding-right: 35px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+   border: none;
+   font-family: sans-serif;
+   font-weight: bold;
+   font-family: sans-serif;
+   font-weight: bold;
+}
