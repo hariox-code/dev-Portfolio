@@ -21,8 +21,8 @@ const [subject, setSubject] = useState("");
 const [message, setMessage] = useState("");
 
 
-function postRequest() {
-  
+function postRequest(e) {
+  e.preventDefault()
      let options={
         method:"POST",
         headers:{
@@ -31,7 +31,7 @@ function postRequest() {
         },
         body:JSON.stringify({name,email,subject,message})
     } 
-    fetch("http://localhost:3000/contact",options)
+    fetch("http://localhost:5000/contact",options)
    .then((response)=>{
     return response.json()
    })
@@ -142,23 +142,23 @@ function postRequest() {
                              <div className="row mb-3">
                    <div className="col-md-6">
             <label className="form-label">Your Name<span className='home-span'>*</span> :</label>
-            <input type="text" className="form-control mb-3" placeholder="Your Name" onChange={(e)=>setName(e.target.value)} required/>
+            <input type="text" className="form-control mb-3" placeholder="Your Name" value={name} onChange={(e)=>setName(e.target.value)} required/>
           </div>
 
           <div className="col-md-6">
             <label className="form-label">Your Email<span className='home-span'>*</span> :</label>
-            <input type="email" className="form-control" placeholder="Your Email" onChange={(e)=>setEmail(e.target.value)} required/>
+            <input type="email" className="form-control" placeholder="Your Email" value={email} onChange={(e)=>setEmail(e.target.value)} required/>
           </div>
         </div>
 
         <div className="mb-3">
           <label className="form-label">Subject<span className='home-span'>*</span> :</label>
-          <input type="text" className="form-control" placeholder='Subject' onChange={(e)=>setSubject(e.target.value)} required/>
+          <input type="text" className="form-control" placeholder='Subject'value={subject} onChange={(e)=>setSubject(e.target.value)} required/>
         </div>
 
         <div className="mb-4">
           <label className="form-label">Your Message<span className='home-span'>*</span> :</label>
-          <textarea className="form-control" rows="3" placeholder='Your Message' onChange={(e)=>setMessage(e.target.value)} required></textarea>
+          <textarea className="form-control" rows="3" placeholder='Your Message' value={message} onChange={(e)=>setMessage(e.target.value)} required></textarea>
         </div>
 
         <button type='submit'
