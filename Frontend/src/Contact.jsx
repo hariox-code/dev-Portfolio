@@ -31,7 +31,7 @@ function postRequest(e) {
         },
         body:JSON.stringify({name,email,subject,message})
     } 
-    fetch("https://your-backend-url.onrender.com/contact",options)
+    fetch("https://your-actual-app.onrender.com/contac",options)
    .then((response)=>{
     return response.json()
    })
